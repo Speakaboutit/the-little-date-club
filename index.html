@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4b1835">
+<title>The Little Date Club ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient a1"></div><div class="ambient a2"></div>
+<header class="top"><a class="brand" href="./">♡ <span>The Little Date Club</span></a><span class="top-note">a tiny club for two</span></header>
+<main class="shell">
+  <section id="welcome" class="panel welcome">
+    <div class="eyebrow">AN OFFICIAL INVITATION</div>
+    <div class="bear" aria-hidden="true">🧸</div>
+    <p class="script">psst… Rose</p>
+    <h1>Would you like to<br><em>go on a date</em> with me?</h1>
+    <p class="sub">I have a little question, and your answer may make someone's entire day.</p>
+    <div class="actions"><button class="btn primary" id="yesBtn">YES, obviously ♡</button><button class="btn ghost" id="noBtn">No 🙄</button></div>
+    <p id="tease" class="tease" aria-live="polite">Choose wisely, madam.</p>
+    <div class="tiny-hearts">♡ &nbsp; ♡ &nbsp; ♡</div>
+  </section>
+
+  <section id="wizard" class="panel wizard hidden">
+    <div class="progress-head"><span id="stepLabel">THE DATE DETAILS</span><span id="stepCount">1 / 5</span></div>
+    <div class="track"><div id="progress" class="progress"></div></div>
+    <div id="stepContent"></div>
+    <div class="wizard-actions"><button class="btn ghost" id="backBtn">← Back</button><button class="btn primary" id="nextBtn">Continue ♡</button></div>
+    <p class="fine">No pressure, just a little planning and a lot of excitement.</p>
+  </section>
+
+  <section id="done" class="panel done hidden">
+    <div class="bear">💌</div><p class="script">it's in the books!</p>
+    <h1>Your date request<br><em>has been sent</em></h1>
+    <p class="sub">The Date Department (one very excited person) has received your request.</p>
+    <div id="summary" class="summary"></div>
+    <p class="fine">You can close this page now. Your invitation has been delivered.</p>
+  </section>
+  <footer>made with an unreasonable amount of ♡ <span>THE LITTLE DATE CLUB · EST. JUST NOW</span></footer>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+</body></html>
